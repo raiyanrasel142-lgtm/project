@@ -1,0 +1,7 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav.navbar.navbar-expand-sm.navbar-dark.bg-primary {
+    background: #412567 !important;
+}

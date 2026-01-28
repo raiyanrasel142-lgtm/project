@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>template </title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <style>
+            nav.navbar.navbar-expand-sm.navbar-dark.bg-primary {
+    background: #412567 !important;
+}
+    .right-btn a {
+    background: red;
+    color: #fff;
+    padding: 14px 27px;
+    text-decoration: none;
+    border-radius: 50px;
+}
+    div#collapsibleNavId {
+    position: relative;
+    left: 648px;
+}
+    a.navbar-brand {
+    position: relative;
+    left: 249px;
+}
+.right-btn {
+    position: relative;
+    left: -138px;
+}
+
+.hero-section{
+    background-image: url(./assets/hero-bg.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.mid-content h2{
+    color: #fff;
+    font-size: 48px;
+    font-weight: 700;
+}
+.mid-content p{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.hero-image img {
+    position: relative;
+    left: 456px;
+    top: 60px;
+}
+.mid-content {
+    position: relative;
+    left: 350px;
+    top: 57px;
+}
+
+.btn-left a {
+    background: green;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 6px;
+    border-radius: 50px;
+    position: absolute;
+    left: 488px;
+    top: 80px;
+}
+.btn-right a {
+    background: orange;
+    text-decoration: none;
+    padding: 11px 26px;
+    color: #fff;
+    position: absolute;
+    border-radius: 50px;
+    left: 930px;
+    top: 721px;
+}
+.btn-left {
+    position: relative;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #120024, #1b0033);
+  color: #fff;
+}
+
+/* About */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about p {
+  max-width: 600px;
+  margin: 15px auto;
+  opacity: 0.8;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.stat {
+  border: 1px dashed #00ffcc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.stat h3 {
+  color: #00ffcc;
+}
+
+/* Why Choose */
+.why {
+  padding: 60px 20px;
+}
+
+.why h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #2a0145;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* Episodes */
+.episodes {
+  padding: 60px 20px;
+}
+
+.episodes h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.episode-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.episode {
+  background: #2a0145;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.thumb {
+  height: 140px;
+  background: #444;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Host */
+.host {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.host-card {
+  background: #2a0145;
+  display: inline-block;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background: #555;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+}
+.card h3 {
+    color: #fff;
+}
+.card p {
+    color: #fff;
+}
+
+.footer {
+  position: relative;
+  padding: 80px 20px;
+  text-align: center;
+  background: 
+    linear-gradient(180deg, rgba(18,0,36,0.9), rgba(18,0,36,0.9)),
+    url("wave-bg.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.footer-content {
+  position: relative;
+  z-index: 2;
+}
+
+.footer .logo {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer .logo span {
+  color: #ff3fd4;
+}
+
+.platforms {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.platforms a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.platforms a:hover {
+  color: #fff;
+}
+
+.footer p {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.footer{
+    background-image: url(./assets/footer-bg.png);
+    background-size: cover;
+
+    background-position: center;
+    height: 400px;
+
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    
+        </style>
+
+    </head>
+
+    <body>
+        
+<marquee behavior="" direction=""> Hello rasel Website</marquee>
+
+        <nav
+            class="navbar navbar-expand-sm navbar-dark bg-primary"
+        >
+            <a class="navbar-brand" href="#"><img src="./assets/Screenshot_2026-01-28_152009-removebg-preview.png" alt=""></a>
+            <button
+                class="navbar-toggler d-lg-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavId"
+                aria-controls="collapsibleNavId"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            ></button>
+            <div class="collapse navbar-collapse" id="collapsibleNavId">
+                <ul class="navbar-nav me-auto mt-2 mt-lg-0 text-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" aria-current="page"
+                            >Home <span class="visually-hidden">(current)</span></a
+                        >
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Episode</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Host</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="#"
+                            id="dropdownId"
+                            data-bs-toggle="dropdown"
+                            aria-haspopup="true"
+                            aria-expanded="false"
+                            >Dropdown</a
+                        >
+                        <div class="dropdown-menu" aria-labelledby="dropdownId">
+                            <a class="dropdown-item" href="#">Action 1</a>
+                            <a class="dropdown-item" href="#">Action 2</a>
+                        </div>
+                    </li>
+                </ul>
+
+            
+            </div>
+
+            
+                <div class="right-btn">
+                    <a href="https://youtu.be/5iGf_KNuN4w?si=UZxkEAvLHQzwQzgL">Subscribe</a>
+                </div>
+        </nav>
+        
+
+        <section class="hero-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="hero-image">
+                            <img src="./assets/heroimage.png" alt="">
+                        </div>
+                        <div class="mid-content">
+                            <h2>TechWave</h2>
+                            <p>Your daily dose of tech insights, productivity hacks, and personal growth</p>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="btn-left">
+                                     <a href="#">Listen On Spotify</a>
+                                </div>
+                           
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="btn-right">
+                                     <a  href="#" >Subscribe</a>
+                                </div>
+                               
+                            </div>
+                        </div>
+                    </div>   
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="about">
+  <h2>About The Podcast</h2>
+  <p>
+    TechWave is your go-to podcast for the latest in technology, innovation,
+    and digital trends. Join us weekly for insightful discussions.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><h3>150K+</h3><span>Listeners</span></div>
+    <div class="stat"><h3>200+</h3><span>Episodes</span></div>
+    <div class="stat"><h3>4.9★</h3><span>Average Rating</span></div>
+    <div class="stat"><h3>50+</h3><span>Countries</span></div>
+  </div>
+</section>
+
+<!-- Why Choose -->
+<section class="why">
+  <h2>Why Choose TechWave</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Premium Audio Quality</h3>
+      <p>Crystal clear sound and professional editing.</p>
+    </div>
+
+    <div class="card">
+      <h3>Mobile Friendly</h3>
+      <p>Listen anytime on any device seamlessly.</p>
+    </div>
+
+    <div class="card">
+      <h3>Global Community</h3>
+      <p>Join listeners from all around the world.</p>
+    </div>
+
+    <div class="card">
+      <h3>Exclusive Interviews</h3>
+      <p>Industry experts and tech leaders.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Episodes -->
+<section class="episodes">
+  <h2>Featured Episodes</h2>
+
+  <div class="episode-cards">
+    <div class="episode">
+      <div class="thumb">
+        <img src="./assets/Screenshot 2026-01-28 163932.png" alt="">
+      </div>
+      <h4>The Future of AI</h4>
+      <p>Exploring how AI shapes our future.</p>
+    </div>
+
+    <div class="episode">
+      <div class="thumb">
+        <img src="./assets/Screenshot 2026-01-28 163940.png" alt="">
+      </div>
+      <h4>Remote Work Habits</h4>
+      <p>Building productivity from anywhere.</p>
+    </div>
+
+    <div class="episode">
+      <div class="thumb">
+        <img src="./assets/Screenshot 2026-01-28 163947.png" alt="">
+      </div>
+      <h4>Career Growth in Tech</h4>
+      <p>Roadmaps for aspiring developers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Host -->
+<section class="host">
+  <h2>Meet The Host</h2>
+  <div class="host-card">
+    <div class="avatar"></div>
+    <h3>Alex Kumar</h3>
+    <p>Tech enthusiast, speaker & podcast host.</p>
+  </div>
+</section>
+
+
+
+
+
+    <footer class="footer">
+  <div class="footer-overlay"></div>
+
+  <div class="footer-content">
+    <h2 class="logo">
+      Tech<span>Wave</span>
+    </h2>
+
+    <div class="platforms">
+      <a href="#">Spotify</a>
+      <a href="#">Apple Podcasts</a>
+      <a href="#">YouTube</a>
+      <a href="#">Twitter</a>
+    </div>
+
+    <p class="copyright">
+      © 2026 TechWave Podcast. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+
+    </body>
+
+    
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+</html>
